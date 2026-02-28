@@ -1,0 +1,28 @@
+{
+	"nodes":[
+		{"id":"title","type":"text","text":"# 🏗️ System Design Mastery\n### 3-Day Battle Plan","x":-200,"y":-500,"width":400,"height":100,"color":"1"},
+		{"id":"day1-header","type":"text","text":"## 📅 DAY 1 — LLD Foundation","x":-800,"y":-350,"width":300,"height":60,"color":"4"},
+		{"id":"oops","type":"file","file":"system-design-mastery/01-OOPs-Masterclass.md","x":-900,"y":-260,"width":250,"height":60,"color":"4"},
+		{"id":"patterns","type":"file","file":"system-design-mastery/02-Design-Patterns-Handbook.md","x":-900,"y":-180,"width":250,"height":60,"color":"4"},
+		{"id":"uml","type":"file","file":"system-design-mastery/03-UML-and-Class-Design.md","x":-900,"y":-100,"width":250,"height":60,"color":"4"},
+		{"id":"day2-header","type":"text","text":"## 📅 DAY 2 — LLD + HLD Start","x":-200,"y":-350,"width":300,"height":60,"color":"6"},
+		{"id":"lld","type":"file","file":"system-design-mastery/04-LLD-Problem-Solutions.md","x":-300,"y":-260,"width":250,"height":60,"color":"6"},
+		{"id":"hld-fund","type":"file","file":"system-design-mastery/05-HLD-Fundamentals-Bible.md","x":-300,"y":-180,"width":250,"height":60,"color":"6"},
+		{"id":"day3-header","type":"text","text":"## 📅 DAY 3 — HLD Deep + Revise","x":400,"y":-350,"width":300,"height":60,"color":"5"},
+		{"id":"hld-prob","type":"file","file":"system-design-mastery/06-HLD-Problem-Solutions.md","x":300,"y":-260,"width":250,"height":60,"color":"5"},
+		{"id":"cheatsheet","type":"file","file":"system-design-mastery/07-SD-Speed-Run-Cheatsheet.md","x":300,"y":-180,"width":250,"height":60,"color":"5"},
+		{"id":"lld-track","type":"text","text":"## 🧱 LLD Track\n- OOPs: 4 Pillars + SOLID\n- 8 Design Patterns\n- UML Class + Sequence Diagrams\n- 5 LLD Problems (Parking Lot, BookMyShow...)","x":-850,"y":10,"width":350,"height":150,"color":"4"},
+		{"id":"hld-track","type":"text","text":"## 🌐 HLD Track\n- Scaling, LB, Caching, DB\n- CAP, Consistent Hashing, Queues\n- 5 HLD Problems (URL Shortener, Chat...)\n- Estimation + API Design","x":250,"y":10,"width":350,"height":150,"color":"5"},
+		{"id":"goal","type":"text","text":"## 🏆 GOAL\n**Design a Parking Lot LLD\nAND explain URL Shortener HLD\nconfidently in an interview**","x":-250,"y":200,"width":350,"height":120,"color":"1"}
+	],
+	"edges":[
+		{"id":"e1","fromNode":"oops","toNode":"patterns","fromSide":"bottom","toSide":"top"},
+		{"id":"e2","fromNode":"patterns","toNode":"uml","fromSide":"bottom","toSide":"top"},
+		{"id":"e3","fromNode":"uml","toNode":"lld","fromSide":"right","toSide":"left","label":"Day 2"},
+		{"id":"e4","fromNode":"lld","toNode":"hld-fund","fromSide":"bottom","toSide":"top"},
+		{"id":"e5","fromNode":"hld-fund","toNode":"hld-prob","fromSide":"right","toSide":"left","label":"Day 3"},
+		{"id":"e6","fromNode":"hld-prob","toNode":"cheatsheet","fromSide":"bottom","toSide":"top"},
+		{"id":"e7","fromNode":"lld-track","toNode":"goal","fromSide":"right","toSide":"left"},
+		{"id":"e8","fromNode":"hld-track","toNode":"goal","fromSide":"left","toSide":"right"}
+	]
+}

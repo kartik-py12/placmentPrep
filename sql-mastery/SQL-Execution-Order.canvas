@@ -1,0 +1,26 @@
+{
+	"nodes":[
+		{"id":"title","type":"text","text":"# ⚡ SQL Execution Order\n**This is NOT the order you write it — this is how it actually runs!**","x":-200,"y":-800,"width":450,"height":120,"color":"6"},
+		{"id":"step1","type":"text","text":"## 1️⃣ FROM / JOIN\n🎯 **Pick the table(s)**\n\nDecides which tables to use and combines them if JOIN is present.\n\n```sql\nFROM employees e\nJOIN departments d ON e.dept_id = d.id\n```","x":-200,"y":-640,"width":450,"height":280,"color":"4"},
+		{"id":"step2","type":"text","text":"## 2️⃣ WHERE\n🚪 **Bouncer — filter individual rows**\n\nRemoves rows that don't match. Cannot use SELECT aliases here!\n\n```sql\nWHERE e.salary > 50000\n```","x":-200,"y":-280,"width":450,"height":260,"color":"1"},
+		{"id":"step3","type":"text","text":"## 3️⃣ GROUP BY\n📦 **Make piles**\n\nPush remaining rows into groups. Each group becomes one output row.\n\n```sql\nGROUP BY d.dept_name\n```","x":-200,"y":50,"width":450,"height":260,"color":"5"},
+		{"id":"step4","type":"text","text":"## 4️⃣ HAVING\n🔍 **Inspector — filter the piles**\n\nRemoves groups that don't match. Uses aggregate functions.\n\n```sql\nHAVING COUNT(*) > 5\n```","x":-200,"y":380,"width":450,"height":240,"color":"6"},
+		{"id":"step5","type":"text","text":"## 5️⃣ SELECT\n🎨 **Pick columns to show**\n\nChooses which columns appear in the result. Aliases are created here.\n\n```sql\nSELECT d.dept_name, COUNT(*) AS emp_count\n```","x":-200,"y":720,"width":450,"height":260,"color":"3"},
+		{"id":"step6","type":"text","text":"## 6️⃣ DISTINCT\n🧹 Remove duplicate rows","x":-200,"y":1080,"width":450,"height":120,"color":"2"},
+		{"id":"step7","type":"text","text":"## 7️⃣ ORDER BY\n📊 **Sort the result**\n\nCAN use aliases (SELECT has already run!)\n\n```sql\nORDER BY emp_count DESC\n```","x":-200,"y":1320,"width":450,"height":240,"color":"4"},
+		{"id":"step8","type":"text","text":"## 8️⃣ LIMIT / OFFSET\n✂️ **Pagination — cut the result**\n\n```sql\nLIMIT 10 OFFSET 20\n```","x":-200,"y":1680,"width":450,"height":160,"color":"1"},
+		{"id":"gotcha1","type":"text","text":"### ❌ Common Mistake\n```sql\nSELECT salary * 12 AS annual\nFROM employees\nWHERE annual > 500000\n-- ERROR! SELECT hasn't run yet\n```\n\n### ✅ Fix\n```sql\nWHERE salary * 12 > 500000\n```","x":700,"y":-325,"width":420,"height":350,"color":"1"},
+		{"id":"gotcha2","type":"text","text":"### 🔑 WHERE vs HAVING\n- **WHERE** = before grouping (rows)\n- **HAVING** = after grouping (groups)\n\nWHERE can't use aggregates!\nHAVING can't filter individual rows!","x":400,"y":80,"width":350,"height":200,"color":"5"}
+	],
+	"edges":[
+		{"id":"e1","fromNode":"step1","fromSide":"bottom","toNode":"step2","toSide":"top"},
+		{"id":"e2","fromNode":"step2","fromSide":"bottom","toNode":"step3","toSide":"top"},
+		{"id":"e3","fromNode":"step3","fromSide":"bottom","toNode":"step4","toSide":"top"},
+		{"id":"e4","fromNode":"step4","fromSide":"bottom","toNode":"step5","toSide":"top"},
+		{"id":"e5","fromNode":"step5","fromSide":"bottom","toNode":"step6","toSide":"top"},
+		{"id":"e6","fromNode":"step6","fromSide":"bottom","toNode":"step7","toSide":"top"},
+		{"id":"e7","fromNode":"step7","fromSide":"bottom","toNode":"step8","toSide":"top"},
+		{"id":"e8","fromNode":"step2","fromSide":"right","toNode":"gotcha1","toSide":"left","label":"⚠️ Can't use aliases"},
+		{"id":"e9","fromNode":"step3","fromSide":"right","toNode":"gotcha2","toSide":"left"}
+	]
+}

@@ -1,0 +1,245 @@
+{
+  "main": {
+    "id": "9e7c7f5f8e0960d9",
+    "type": "split",
+    "children": [
+      {
+        "id": "2644c0cf479d37b9",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "89cd931c1f036784",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "sql-mastery/07-SQL-Tricky-Gotchas.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "07-SQL-Tricky-Gotchas"
+            }
+          },
+          {
+            "id": "59dabc2a208e7307",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "microservices-mastery/deep-dives/docker/00-What-Is-Docker.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "00-What-Is-Docker"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "1f64706f19724f5b",
+    "type": "split",
+    "children": [
+      {
+        "id": "153f5904fe020c2b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ea247188d2aedf68",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "6bdca5ace483ac4c",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "e05da1dfcb28370a",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "aaf52e7046602dfa",
+    "type": "split",
+    "children": [
+      {
+        "id": "ace1f1c4b7121a4b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "36ed2eb1c3cacf5b",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "notes/00-Introduction/01-What-is-DP.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for 01-What-is-DP"
+            }
+          },
+          {
+            "id": "3265c1b4f37ea4c4",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "notes/00-Introduction/01-What-is-DP.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from 01-What-is-DP"
+            }
+          },
+          {
+            "id": "04728e689ebf6990",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "59555d30c79a09d5",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "8f596de5ec3829dd",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "notes/00-Introduction/01-What-is-DP.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of 01-What-is-DP"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "59dabc2a208e7307",
+  "lastOpenFiles": [
+    "microservices-mastery/deep-dives/docker/01-Dockerfile-Mastery.md",
+    "system-design-mastery/HLD-Architecture-Map.canvas",
+    "microservices-mastery/03-Your-First-Microservice.md",
+    "microservices-mastery/deep-dives/distributed-transactions/01-Consistency-Models.md",
+    "microservices-mastery/deep-dives/distributed-transactions/00-ACID-And-Distributed-Problems.md",
+    "microservices-mastery/deep-dives/auth/02-OAuth2-And-SSO.md",
+    "microservices-mastery/deep-dives/auth/01-JWT-Complete-Guide.md",
+    "microservices-mastery/deep-dives/auth/00-Authentication-Fundamentals.md",
+    "microservices-mastery/deep-dives/grpc/02-gRPC-Core-Concepts.md",
+    "microservices-mastery/deep-dives/grpc/01-Protocol-Buffers.md",
+    "microservices-mastery/deep-dives/grpc/00-API-Communication-Fundamentals.md",
+    "microservices-mastery/deep-dives/rabbitmq/03-Reliability-And-Delivery.md",
+    "microservices-mastery/deep-dives/rabbitmq/02-Exchange-Types-Masterclass.md",
+    "microservices-mastery/deep-dives/rabbitmq/01-Core-Concepts.md",
+    "microservices-mastery/deep-dives/rabbitmq/00-Message-Queues-101.md",
+    "microservices-mastery/deep-dives/kafka/03-KafkaJS-Deep-Dive.md",
+    "microservices-mastery/deep-dives/kafka/02-Setup-And-First-Message.md",
+    "microservices-mastery/deep-dives/kafka/01-Kafka-Core-Concepts.md",
+    "microservices-mastery/deep-dives/kafka/00-Event-Driven-Architecture.md",
+    "microservices-mastery/deep-dives/docker/03-Docker-Compose-From-Zero.md",
+    "microservices-mastery/deep-dives/docker/02-Docker-CLI-And-Workflows.md",
+    "microservices-mastery/deep-dives/docker/00-What-Is-Docker.md",
+    "microservices-mastery/deep-dives/01-Docker-Compose-Multi-Service.md",
+    "microservices-mastery/deep-dives/auth/03-Auth-In-Distributed-Systems.md",
+    "microservices-mastery/deep-dives/grpc/03-Building-gRPC-Services.md",
+    "microservices-mastery/deep-dives/distributed-transactions/02-Saga-Pattern-Implementation.md",
+    "microservices-mastery/deep-dives/distributed-transactions",
+    "microservices-mastery/deep-dives/auth",
+    "microservices-mastery/deep-dives/grpc",
+    "microservices-mastery/deep-dives/rabbitmq",
+    "microservices-mastery/deep-dives/kafka",
+    "microservices-mastery/deep-dives/docker",
+    "microservices-mastery/deep-dives",
+    "microservices-mastery",
+    "system-design-mastery/LLD-Patterns-Map.canvas",
+    "system-design-mastery/SD-Mastery-Map.canvas",
+    "system-design-mastery",
+    "sql-mastery/SQL-Execution-Order.canvas",
+    "sql-mastery/SQL-Mastery-Map.canvas",
+    "sql-mastery/JOIN-Types-Map.canvas",
+    "search_mermaid.ps1"
+  ]
+}

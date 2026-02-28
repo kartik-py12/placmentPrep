@@ -1,0 +1,21 @@
+{
+	"nodes":[
+		{"id":"tables","type":"text","text":"### 📋 Sample Data\n| employees ||\n|---|---|\n| Amit | dept=101 |\n| Priya | dept=102 |\n| Rahul | dept=101 |\n| **Neha** | **dept=NULL** |\n\n| departments ||\n|---|---|\n| 101 | Engineering |\n| 102 | Design |\n| **103** | **Marketing** |","x":-100,"y":-340,"width":500,"height":270,"color":"2"},
+		{"id":"inner","type":"text","text":"## ⚡ INNER JOIN\n**Only matching rows from BOTH sides**\n\n| employee | department |\n|----------|------------|\n| ✅ Amit | Engineering |\n| ✅ Priya | Design |\n| ✅ Rahul | Engineering |\n\n❌ Neha dropped (no dept)\n❌ Marketing dropped (no employee)\n\n**→ 3 rows**","x":-500,"y":0,"width":350,"height":300,"color":"3"},
+		{"id":"left","type":"text","text":"## ⬅️ LEFT JOIN\n**ALL from left + matching from right**\n\n| employee | department |\n|----------|------------|\n| ✅ Amit | Engineering |\n| ✅ Priya | Design |\n| ✅ Rahul | Engineering |\n| 🟡 Neha | **NULL** |\n\n❌ Marketing still dropped\n\n**→ 4 rows** (all employees kept)","x":0,"y":0,"width":350,"height":300,"color":"4"},
+		{"id":"right","type":"text","text":"## ➡️ RIGHT JOIN\n**ALL from right + matching from left**\n\n| employee | department |\n|----------|------------|\n| ✅ Amit | Engineering |\n| ✅ Priya | Design |\n| ✅ Rahul | Engineering |\n| 🟡 **NULL** | Marketing |\n\n❌ Neha dropped\n\n**→ 4 rows** (all depts kept)","x":500,"y":0,"width":350,"height":300,"color":"5"},
+		{"id":"full","type":"text","text":"## ↔️ FULL OUTER JOIN\n**Everything from both sides**\n\n| employee | department |\n|----------|------------|\n| ✅ Amit | Engineering |\n| ✅ Priya | Design |\n| ✅ Rahul | Engineering |\n| 🟡 Neha | **NULL** |\n| 🟡 **NULL** | Marketing |\n\n**→ 5 rows** (nothing dropped)\n\n⚠️ MySQL: Use `LEFT JOIN UNION RIGHT JOIN`","x":-500,"y":380,"width":350,"height":320,"color":"6"},
+		{"id":"antijoin","type":"text","text":"## 🚫 Anti-Join (LEFT JOIN + IS NULL)\n**Rows from left with NO match on right**\n\n```sql\nSELECT e.name\nFROM employees e\nLEFT JOIN departments d\n  ON e.dept_id = d.id\nWHERE d.id IS NULL;\n```\n\n| employee |\n|----------|\n| 🟡 Neha |\n\n**→ Finds \"orphan\" rows**\n🔥 Super common in interviews!","x":0,"y":380,"width":350,"height":320,"color":"1"},
+		{"id":"selfjoin","type":"text","text":"## 🔄 Self JOIN\n**Same table joined to itself**\n\n```sql\nSELECT e.name, m.name AS manager\nFROM employees e\nLEFT JOIN employees m\n  ON e.manager_id = m.id;\n```\n\nUse case: employee → manager\nThe table acts as BOTH left and right!\nDifferent aliases (e, m) distinguish them.","x":500,"y":380,"width":350,"height":320,"color":"2"},
+		{"id":"decision","type":"text","text":"## 🧠 Decision Guide\n\n| Question | Use |\n|----------|-----|\n| Only matching rows? | **INNER** |\n| All from left, even unmatched? | **LEFT** |\n| Find rows with NO match? | **LEFT + IS NULL** |\n| Table references itself? | **Self JOIN** |\n| All combos (sizes × colors)? | **CROSS JOIN** |","x":-100,"y":780,"width":560,"height":300,"color":"3"},
+		{"id":"title","type":"text","text":"# 🔗 JOIN Types — Visual Map\nTwo tables: **employees** (left) and **departments** (right)","x":-100,"y":-500,"width":500,"height":100,"color":"6"}
+	],
+	"edges":[
+		{"id":"e1","fromNode":"tables","fromSide":"bottom","toNode":"inner","toSide":"top"},
+		{"id":"e2","fromNode":"tables","fromSide":"bottom","toNode":"left","toSide":"top"},
+		{"id":"e3","fromNode":"tables","fromSide":"bottom","toNode":"right","toSide":"top"},
+		{"id":"e4","fromNode":"left","fromSide":"bottom","toNode":"antijoin","toSide":"top","label":"+ WHERE IS NULL"},
+		{"id":"e5","fromNode":"inner","fromSide":"bottom","toNode":"full","toSide":"top"},
+		{"id":"e6","fromNode":"right","fromSide":"bottom","toNode":"selfjoin","toSide":"top"}
+	]
+}

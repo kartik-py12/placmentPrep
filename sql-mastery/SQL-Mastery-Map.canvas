@@ -1,0 +1,29 @@
+{
+	"nodes":[
+		{"id":"windows","type":"text","text":"## 🪟 Window Functions (Day 2 Morning — DIFFERENTIATOR)\n\n- ✅ ROW_NUMBER / RANK / DENSE_RANK\n- ✅ Top N per group pattern\n- ✅ LAG / LEAD\n- ✅ Running total: SUM() OVER()\n- ✅ Moving average: ROWS BETWEEN\n- ✅ NTILE (quartiles)\n- ✅ PARTITION BY vs GROUP BY\n\n📁 [[02-SQL-Queries-Masterclass]] Part 3","x":-300,"y":140,"width":430,"height":340,"color":"6"},
+		{"id":"patterns","type":"text","text":"## 🎯 Pattern Cheat\n\n| See... | Use... |\n|--------|--------|\n| per / each | GROUP BY |\n| more than N groups | HAVING |\n| NEVER / NO | LEFT JOIN + IS NULL |\n| top N per group | DENSE_RANK |\n| consecutive | LAG/LEAD |\n| running total | SUM OVER |\n| Nth highest | DENSE_RANK or OFFSET |\n| duplicate | GROUP BY HAVING >1 |\n| pivot | CASE inside aggregate |","x":970,"y":-440,"width":430,"height":420,"color":"3"},
+		{"id":"joins","type":"text","text":"## 🔗 JOINs (Day 1 Evening — CRITICAL)\n\n- ✅ INNER JOIN (only matches)\n- ✅ LEFT JOIN (all left + matches)\n- ✅ RIGHT JOIN (all right + matches)\n- ✅ FULL OUTER JOIN (all from both)\n- ✅ Self-JOIN (employee ↔ manager)\n- ✅ CROSS JOIN (cartesian product)\n- ✅ Anti-JOIN (LEFT JOIN + IS NULL)\n- ⚠️ ON vs WHERE in LEFT JOIN (gotcha!)\n\n📁 [[02-SQL-Queries-Masterclass]] Part 1\n📁 [[04-SQL-Visual-Thinking]] Level 3","x":360,"y":-520,"width":410,"height":410,"color":"4"},
+		{"id":"aggregates","type":"text","text":"## 📊 Aggregates & GROUP BY (Day 1 Afternoon)\n\n- ✅ COUNT / SUM / AVG / MIN / MAX\n- ✅ GROUP BY (visualize as \"piles\")\n- ✅ HAVING (filter groups, not rows)\n- ✅ WHERE vs HAVING\n- ✅ CASE WHEN (SQL's IF-ELSE)\n- ✅ COUNT(*) vs COUNT(col) — NULL trap!\n\n📁 [[01-SQL-Foundations]] §9-14","x":-300,"y":-520,"width":430,"height":330,"color":"4"},
+		{"id":"danger","type":"text","text":"## ⚠️ Top 5 Rejection Reasons\n\n1. Can't explain execution order\n2. Writes LEFT JOIN but doesn't know WHERE vs ON difference\n3. NULL in NOT IN → empty result (gotcha!)\n4. Can't do \"Top N per group\" (window functions)\n5. Says \"1NF 2NF 3NF\" but can't give example tables","x":920,"y":255,"width":430,"height":280,"color":"1"},
+		{"id":"revision","type":"text","text":"## 🚀 Interview Day\n\n- 📋 Cheatsheet: [[06-SQL-Speed-Run-Cheatsheet]]\n- 🧩 Gotchas: [[07-SQL-Tricky-Gotchas]]\n- 🧠 Pattern recognition table\n- 🗣️ Theory quick-fire (speak out loud)\n- ✅ Score yourself on 32 gotchas\n\n**Read these 30 min before the interview.**","x":480,"y":655,"width":490,"height":265,"color":"1"},
+		{"id":"cte","type":"text","text":"## 📦 CTEs & Set Ops (Day 2 Afternoon)\n\n- ✅ WITH ... AS (readable subqueries)\n- ✅ Recursive CTE (org hierarchy)\n- ✅ UNION / UNION ALL\n- ✅ INTERSECT / EXCEPT\n\n📁 [[02-SQL-Queries-Masterclass]] Parts 4-5","x":390,"y":140,"width":450,"height":255,"color":"5"},
+		{"id":"subqueries","type":"text","text":"## 🔄 Subqueries (Day 2 Morning)\n\n- ✅ Scalar subquery (in WHERE)\n- ✅ List subquery (IN / NOT IN)\n- ✅ Correlated subquery (runs per row)\n- ✅ EXISTS vs IN\n- ✅ Derived table (subquery in FROM)\n\n📁 [[02-SQL-Queries-Masterclass]] Part 2","x":-1080,"y":140,"width":440,"height":255,"color":"5"},
+		{"id":"theory","type":"text","text":"## 🧠 DBMS Theory (Day 2 Afternoon)\n\n- ✅ Normalization: 1NF → 2NF → 3NF → BCNF\n- ✅ ACID properties\n- ✅ Transaction isolation levels\n- ✅ Dirty/Phantom/Non-repeatable reads\n- ✅ Locks & Deadlocks\n- ✅ Views / Stored Procs / Triggers\n- ✅ SQL Injection\n- ✅ SQL vs NoSQL\n- ✅ Indexing (B+ tree, composite, leftmost prefix)\n\n📁 [[05-SQL-Theory-Blitz]]","x":-860,"y":623,"width":380,"height":330,"color":"5"},
+		{"id":"practice","type":"text","text":"## 🏋️ Practice & PYQs (Day 2 Evening)\n\n- 35 company-tagged problems (Easy → Hard)\n- \"Explain this query\" section\n- 32 LeetCode must-do list\n- 8 practice problems in Visual Thinking\n\n📁 [[03-SQL-Interview-PYQ-Bank]]\n📁 [[04-SQL-Visual-Thinking]] Level 6","x":-200,"y":663,"width":380,"height":250,"color":"6"},
+		{"id":"foundations","type":"text","text":"## 🧱 Foundations (Day 1 Morning)\n\n- ✅ SELECT / FROM / WHERE\n- ✅ ORDER BY / LIMIT / OFFSET\n- ✅ AND / OR / NOT / IN / BETWEEN / LIKE\n- ✅ IS NULL / IS NOT NULL\n- ✅ COALESCE / IFNULL\n- ✅ INSERT / UPDATE / DELETE\n- ✅ CREATE TABLE + constraints\n- ✅ Data types (INT, VARCHAR, DECIMAL, DATE)\n- ✅ Execution Order (memorize!)\n\n📁 [[01-SQL-Foundations]]","x":-1000,"y":-420,"width":520,"height":400,"color":"4"},
+		{"id":"title","type":"text","text":"# 🗺️ SQL Mastery Map\n\nYour complete SQL interview syllabus at a glance.\nGreen = must-know, Yellow = important, Red = advanced differentiator.","x":-320,"y":-800,"width":500,"height":160}
+	],
+	"edges":[
+		{"id":"e1","fromNode":"foundations","fromSide":"right","toNode":"aggregates","toSide":"left","label":"then"},
+		{"id":"e2","fromNode":"aggregates","fromSide":"right","toNode":"joins","toSide":"left","label":"then"},
+		{"id":"e3","fromNode":"joins","fromSide":"bottom","toNode":"subqueries","toSide":"top","label":"Day 2"},
+		{"id":"e4","fromNode":"subqueries","fromSide":"right","toNode":"windows","toSide":"left","label":"then"},
+		{"id":"e5","fromNode":"windows","fromSide":"right","toNode":"cte","toSide":"left","label":"then"},
+		{"id":"e6","fromNode":"subqueries","fromSide":"bottom","toNode":"theory","toSide":"top","label":"afternoon"},
+		{"id":"e7","fromNode":"cte","fromSide":"bottom","toNode":"practice","toSide":"top","label":"evening"},
+		{"id":"e8","fromNode":"theory","fromSide":"right","toNode":"practice","toSide":"left"},
+		{"id":"e9","fromNode":"practice","fromSide":"right","toNode":"revision","toSide":"left","label":"Interview!"},
+		{"id":"e10","fromNode":"joins","fromSide":"right","toNode":"patterns","toSide":"left","label":"reference"},
+		{"id":"e11","fromNode":"patterns","fromSide":"bottom","toNode":"danger","toSide":"top","label":"watch out!"}
+	]
+}

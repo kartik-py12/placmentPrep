@@ -1,0 +1,27 @@
+{
+	"nodes":[
+		{"id":"title","type":"text","text":"# 🎨 Design Patterns at a Glance","x":-150,"y":-400,"width":350,"height":60,"color":"1"},
+		{"id":"creational-header","type":"text","text":"## 🏗️ Creational\n*How objects are created*","x":-600,"y":-300,"width":250,"height":70,"color":"4"},
+		{"id":"singleton","type":"text","text":"### Singleton\n**One instance only**\n- DB Pool, Logger, Config\n- Thread-safe: Bill Pugh\n- Private constructor","x":-750,"y":-200,"width":220,"height":140,"color":"4"},
+		{"id":"factory","type":"text","text":"### Factory\n**Create without knowing type**\n- ShapeFactory.create(\"circle\")\n- Follows OCP\n- Centralizes creation","x":-500,"y":-200,"width":220,"height":140,"color":"4"},
+		{"id":"builder","type":"text","text":"### Builder\n**Step-by-step construction**\n- Complex objects, many params\n- Fluent API: .name().age().build()\n- Immutable result","x":-600,"y":-30,"width":220,"height":140,"color":"4"},
+		{"id":"structural-header","type":"text","text":"## 🔧 Structural\n*How objects are composed*","x":-100,"y":-300,"width":250,"height":70,"color":"6"},
+		{"id":"adapter","type":"text","text":"### Adapter\n**Incompatible → Compatible**\n- Power adapter analogy\n- Wraps foreign interface\n- Legacy integration","x":-200,"y":-200,"width":220,"height":140,"color":"6"},
+		{"id":"decorator","type":"text","text":"### Decorator\n**Add features dynamically**\n- Coffee + Milk + Sugar\n- Java I/O streams\n- Wraps layer by layer","x":50,"y":-200,"width":220,"height":140,"color":"6"},
+		{"id":"behavioral-header","type":"text","text":"## 📡 Behavioral\n*How objects communicate*","x":400,"y":-300,"width":250,"height":70,"color":"5"},
+		{"id":"observer","type":"text","text":"### Observer\n**One changes → Many notified**\n- YouTube subscribe\n- Event systems, MVC\n- Subject + Observers","x":300,"y":-200,"width":220,"height":140,"color":"5"},
+		{"id":"strategy","type":"text","text":"### Strategy\n**Swap algorithms at runtime**\n- Payment: Card/UPI/PayPal\n- Google Maps routes\n- Context + Strategy interface","x":550,"y":-200,"width":220,"height":140,"color":"5"},
+		{"id":"command","type":"text","text":"### Command\n**Request as object**\n- Undo/Redo (Ctrl+Z)\n- Remote control buttons\n- Invoker → Command → Receiver","x":400,"y":-30,"width":220,"height":140,"color":"5"},
+		{"id":"when","type":"text","text":"## 🧭 Quick Decision\n| Need | Pattern |\n|---|---|\n| One instance | Singleton |\n| Object creation | Factory |\n| Many optional params | Builder |\n| Interface mismatch | Adapter |\n| Add behavior | Decorator |\n| Pub/Sub events | Observer |\n| Swap algorithms | Strategy |\n| Undo/queue | Command |","x":-150,"y":150,"width":350,"height":250,"color":"1"}
+	],
+	"edges":[
+		{"id":"e1","fromNode":"creational-header","toNode":"singleton","fromSide":"bottom","toSide":"top"},
+		{"id":"e2","fromNode":"creational-header","toNode":"factory","fromSide":"bottom","toSide":"top"},
+		{"id":"e3","fromNode":"singleton","toNode":"builder","fromSide":"bottom","toSide":"top"},
+		{"id":"e4","fromNode":"structural-header","toNode":"adapter","fromSide":"bottom","toSide":"top"},
+		{"id":"e5","fromNode":"structural-header","toNode":"decorator","fromSide":"bottom","toSide":"top"},
+		{"id":"e6","fromNode":"behavioral-header","toNode":"observer","fromSide":"bottom","toSide":"top"},
+		{"id":"e7","fromNode":"behavioral-header","toNode":"strategy","fromSide":"bottom","toSide":"top"},
+		{"id":"e8","fromNode":"observer","toNode":"command","fromSide":"bottom","toSide":"top"}
+	]
+}

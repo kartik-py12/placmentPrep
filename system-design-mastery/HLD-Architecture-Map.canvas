@@ -1,0 +1,28 @@
+{
+	"nodes":[
+		{"id":"cdn","type":"text","text":"### 🌍 CDN\n- Static files (images, CSS, JS)\n- Edge servers worldwide\n- CloudFront, Cloudflare\n- Reduces latency 200ms → 20ms","x":-500,"y":-280,"width":250,"height":130,"color":"6"},
+		{"id":"servers","type":"text","text":"### 🖥️ Application Servers\n- Stateless (scale horizontally)\n- Business logic\n- REST / GraphQL APIs\n- Auto-scaling groups","x":-150,"y":-100,"width":300,"height":180,"color":"6"},
+		{"id":"api-gateway","type":"text","text":"### 🚪 API Gateway\n- Rate limiting\n- Authentication\n- Request routing\n- SSL termination","x":500,"y":-280,"width":220,"height":130,"color":"4"},
+		{"id":"workers","type":"text","text":"### 👷 Background Workers\n- Process queue messages\n- Send emails/SMS\n- Generate reports\n- Image processing\n- Independent scaling","x":415,"y":200,"width":250,"height":140,"color":"5"},
+		{"id":"mq","type":"text","text":"### 📨 Message Queue\n- Kafka (streaming, replay)\n- RabbitMQ (task queue)\n- Decoupling services\n- Async processing\n- Retry with dead letter queue","x":540,"y":-110,"width":250,"height":140,"color":"5"},
+		{"id":"cache","type":"text","text":"### ⚡ Cache (Redis)\n- Cache-Aside strategy\n- LRU eviction\n- 80-90% hit rate\n- Sessions, hot data\n- TTL for expiry","x":-720,"y":-110,"width":250,"height":140,"color":"5"},
+		{"id":"sql","type":"text","text":"### 🗄️ SQL Database\n- PostgreSQL, MySQL\n- ACID transactions\n- Complex joins\n- Master-Slave replication\n- Best for: orders, banking, inventory","x":-595,"y":200,"width":250,"height":140,"color":"1"},
+		{"id":"nosql","type":"text","text":"### 📦 NoSQL Database\n- MongoDB (documents)\n- Cassandra (columns, writes)\n- Redis (key-value, cache)\n- DynamoDB (managed)\n- Best for: feeds, profiles, logs","x":-50,"y":180,"width":250,"height":140,"color":"1"},
+		{"id":"concepts","type":"text","text":"## 🔑 Key Concepts\n| Concept | Quick Note |\n|---|---|\n| CAP | CP (consistent) vs AP (available) |\n| Sharding | Hash-based or Range-based |\n| Consistent Hashing | Add server → 1/N data moves |\n| Replication | Master writes, slaves read |\n| Rate Limiting | Token Bucket in Redis |","x":-275,"y":440,"width":450,"height":200,"color":"1"},
+		{"id":"lb","type":"text","text":"### ⚖️ Load Balancer\n- Distributes traffic across servers\n- Round Robin / Least Connections\n- L4 (transport) vs L7 (application)\n- Health checks + failover","x":-150,"y":-280,"width":300,"height":170,"color":"4"},
+		{"id":"title","type":"text","text":"# 🌐 HLD Architecture Map\n### How Real Systems Are Built","x":-175,"y":-560,"width":350,"height":80,"color":"1"},
+		{"id":"client","type":"text","text":"## 👤 Clients\nBrowsers, Mobile Apps, APIs","x":-150,"y":-440,"width":300,"height":100,"color":"0"}
+	],
+	"edges":[
+		{"id":"e1","fromNode":"client","fromSide":"bottom","toNode":"cdn","toSide":"top","label":"static"},
+		{"id":"e2","fromNode":"client","fromSide":"bottom","toNode":"lb","toSide":"top","label":"requests"},
+		{"id":"e3","fromNode":"lb","fromSide":"right","toNode":"api-gateway","toSide":"left"},
+		{"id":"e4","fromNode":"lb","fromSide":"bottom","toNode":"servers","toSide":"top"},
+		{"id":"e5","fromNode":"servers","fromSide":"left","toNode":"cache","toSide":"right","label":"check first"},
+		{"id":"e6","fromNode":"servers","fromSide":"right","toNode":"mq","toSide":"left","label":"async tasks"},
+		{"id":"e7","fromNode":"servers","fromSide":"bottom","toNode":"sql","toSide":"top","label":"structured data"},
+		{"id":"e8","fromNode":"servers","fromSide":"bottom","toNode":"nosql","toSide":"top","label":"flexible data"},
+		{"id":"e9","fromNode":"mq","fromSide":"bottom","toNode":"workers","toSide":"top","label":"consume"},
+		{"id":"e10","fromNode":"cache","fromSide":"bottom","toNode":"sql","toSide":"top","label":"cache miss"}
+	]
+}
